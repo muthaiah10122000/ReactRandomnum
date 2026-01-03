@@ -1,0 +1,3 @@
+This is a simple Random Number Generator app built using React, HTML, and CSS to practice state management with the useState hook. The app generates and displays a random number each time the user clicks a button. React’s useState is used to store and update the generated number, allowing the UI to update instantly without a page reload. Basic HTML structure and clean CSS styling ensure a minimal and user-friendly interface, making this project ideal for beginners learning React interactivity and event handling.
+
+<img width="1898" height="911" alt="image" src="https://github.com/user-attachments/assets/e15e0652-3f42-4529-9a79-a5bb73838f35" />
